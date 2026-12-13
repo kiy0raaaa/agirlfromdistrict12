@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-soot: #161316;
+  --color-onyx: #2D282C;
+  --color-onyx-raised: #3A3439;
+  --color-bone: #E9E2D0;
+  --color-bone-dim: #CFC6AE;
+  --color-ash: #8D969C;
+  --color-ember: #D2381F;
+  --color-ember-dark: #B92F18;
+  --color-capitol-gold: #E3B53C;
+
+  --color-d1: #A2A524;
+  --color-d3: #3C6FB4;
+  --color-d4: #1B5366;
+  --color-d9: #EFD43A;
+  --color-d11: #626B24;
+  --color-d12: #2D282C;
+
+  --font-display: 'Big Shoulders Display', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --font-capitol: 'Bodoni Moda', serif;
+}
+
+@layer base {
+  body {
+    @apply bg-soot text-bone font-mono text-[15px] leading-[25px];
+  }
+}
+
+/* label bergaya stempel, dipakai di banyak tempat */
+@utility stamp {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+@utility heading-m {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 38px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+@utility heading-l {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 56px;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
