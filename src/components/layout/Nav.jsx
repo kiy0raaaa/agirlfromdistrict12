@@ -6,9 +6,9 @@ export default function Nav() {
     <header className="flex items-end justify-between border-b border-onyx-raised px-12">
       <NavLink to="/" className="flex flex-col gap-1 pt-5 pb-4">
         <span className="font-display text-[36px] leading-[38px] font-bold tracking-[0.02em]">
-          KIARA
+          KIARA'S FILE
         </span>
-        <span className="stamp text-ash">Panem · District 3 · Technology</span>
+        <span className="stamp text-ash">Panem · District 12 · Mining</span>
       </NavLink>
 
       <nav className="flex gap-7">

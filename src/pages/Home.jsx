@@ -13,14 +13,12 @@ export default function Home() {
       <section className="flex flex-col items-center gap-12 px-6 py-12 lg:flex-row lg:px-12 lg:py-[72px]">
         <div className="flex flex-1 flex-col gap-7">
           <span className="stamp text-ember">Tribute file · Ref KL-2026-Δ09</span>
-          <h1 className="font-display text-[120px] leading-[110px] font-black tracking-[-0.01em] lg:text-[200px] lg:leading-[176px]">
-            KIARA.
+          <h1 className="font-display text-[120px] leading-[110px] font-black tracking-[-0.01em] lg:text-[160px] lg:leading-[176px]">
+            WELCOME, SPONSOR.
           </h1>
-          <h2 className="heading-m">Computer science student. Frontend builder.</h2>
+          <h2 className="heading-m">Computer science student. Future Frontend Developer.</h2>
           <p className="max-w-[600px] text-ash">
-            Detail-oriented to a fault: I double-check, then triple-check. Right now I build
-            small web projects, sharpen my design eye and prepare for life at Universitas
-            Gadjah Mada.
+            Studying at Universitas Gadjah Mada. Outside class, I build web projects, tweak layouts until they feel right, and keep learning by doing.
           </p>
           <div className="flex flex-col gap-4 pt-2 sm:flex-row">
             <Button as={Link} to="/arena-record" className="text-center">

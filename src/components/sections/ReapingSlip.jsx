@@ -6,7 +6,7 @@ export default function ReapingSlip({ photo }) {
       <div className="flex items-start justify-between">
         <div className="flex flex-col gap-1">
           <span className="stamp">Office of the Reaping</span>
-          <span className="stamp text-onyx-raised">District 3 · Technology</span>
+          <span className="stamp text-onyx-raised">District 12 · Mining</span>
         </div>
         <span className="stamp text-ember">Nº 0001</span>
       </div>
@@ -14,8 +14,8 @@ export default function ReapingSlip({ photo }) {
       <hr className="border-t-2 border-soot" />
 
       <span className="stamp text-onyx-raised">Tribute</span>
-      <p className="font-display text-[96px] leading-[88px] font-extrabold lg:text-[120px] lg:leading-[110px]">
-        KIARA
+      <p className="font-display text-[96px] leading-[88px] font-extrabold lg:text-[80px] lg:leading-[70px]">
+        KIARA AISHA PUTRI
       </p>
 
       <div className="flex items-start gap-5">
@@ -29,9 +29,9 @@ export default function ReapingSlip({ photo }) {
         </dl>
 
         {photo ? (
-          <img src={photo} alt="Kiara" className="h-[170px] w-[132px] object-cover" />
+          <img src={photo} alt="Kiara" className="h-[210px] w-[162px] object-cover" />
         ) : (
-          <div className="stamp flex h-[170px] w-[132px] items-center justify-center bg-onyx text-ash">
+          <div className="stamp flex h-[90px] w-[132px] items-center justify-center bg-onyx text-ash">
             Photo
           </div>
         )}
@@ -41,7 +41,7 @@ export default function ReapingSlip({ photo }) {
 
       <span className="stamp text-onyx-raised">Special trait</span>
       <p className="text-[13px] leading-5">
-        Scanning surroundings with an internal radar. Noticing the overlooked.
+        Quick to adapt to new spaces, easy to talk to, and careful with the details. Once I want something, I go all in.
       </p>
 
       <div className="flex items-center gap-1.5">
@@ -52,7 +52,7 @@ export default function ReapingSlip({ photo }) {
         <span className="stamp ml-2">11/12</span>
       </div>
 
-      <span className="heading-m absolute top-[380px] left-[240px] rotate-[8deg] border-[3px] border-ember px-3.5 py-1.5 text-ember max-lg:left-[200px]">
+      <span className="heading-m absolute top-[420px] left-[240px] rotate-[8deg] border-[3px] border-ember px-3.5 py-1.5 text-ember max-lg:left-[200px]">
         Active
       </span>
     </div>
