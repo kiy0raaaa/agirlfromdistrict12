@@ -52,7 +52,7 @@ export default function ReapingSlip({ photo }) {
         <span className="stamp ml-2">11/12</span>
       </div>
 
-      <span className="heading-m absolute top-[420px] left-[240px] rotate-[8deg] border-[3px] border-ember px-3.5 py-1.5 text-ember max-lg:left-[200px]">
+      <span className="heading-m absolute top-[450px] left-[240px] rotate-[8deg] border-[3px] border-ember px-3.5 py-1.5 text-ember max-lg:left-[200px]">
         Active
       </span>
     </div>
