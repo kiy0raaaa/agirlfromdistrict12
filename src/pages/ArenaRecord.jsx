@@ -14,7 +14,7 @@ export default function ArenaRecord() {
         <span className="stamp text-ember">
           Arena record · {experiences.length} alliances · {achievements.length} victories
         </span>
-        <span className="flex col-auto gap-4 items-center">
+        <span className="flex col-auto gap-20 items-center">
           <h1 className="font-display text-[80px] leading-[80px] font-extrabold uppercase lg:text-[120px] lg:leading-[110px]">
             Arena Record
           </h1>
