@@ -6,7 +6,7 @@ export const experiences = [
     kind: 'Organization',
     org: 'OmahTI UGM',
     role: 'Front-End Member',
-    desc: 'Satu-dua kalimat tentang apa yang kamu kerjakan di sini.',
+    desc: 'Nanti aku isi ye.',
     status: 'Active',
   },
   {
@@ -15,7 +15,7 @@ export const experiences = [
     kind: 'Organization',
     org: 'Google Developer Groups on Campus UGM',
     role: 'Front-End Member',
-    desc: 'Satu-dua kalimat tentang apa yang kamu kerjakan di sini.',
+    desc: 'Nanti aku isi ye.',
     status: 'Active',
   },
 ]

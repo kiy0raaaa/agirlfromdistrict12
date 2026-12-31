@@ -18,7 +18,7 @@ export const bulletins = [
     items: [
       'Engaging in personal projects that align with my interests and goals',
       'Exploring creative ideas and improving skills in various areas',
-      'Joining an organisation or community',
+      'Joining an organization or community',
     ],
   },
 ]

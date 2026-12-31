@@ -19,11 +19,11 @@ export default function FranchiseCard({ franchise, onOpen }) {
         </div>
       )}
 
-      <span className="stamp absolute top-0 left-0 max-w-full truncate bg-soot px-2.5 py-1.5 text-[10px]! leading-[14px]! tracking-[0.08em]! text-bone">{type}</span>
+      <span className="stamp absolute top-0 left-0 max-w-full bg-soot text-left px-2.5 py-1.5 text-[10px]! leading-[14px]! tracking-[0.08em]! text-bone">{type}</span>
 
-      <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 bg-soot px-4 py-4">
-        <span className="font-display text-[26px] leading-[28px] font-bold uppercase">{name}</span>
-        <span className="stamp shrink-0 pb-1 text-ember opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100 max-lg:opacity-100">
+      <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 bg-soot px-3 py-3 sm:px-4 sm:py-4">
+        <span className="font-display text-[22px] leading-6 sm:text-[26px] sm:leading-7 font-bold uppercase">{name}</span>
+        <span className="stamp hidden shrink-0 pb-1 text-ember sm:inline opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100 max-lg:opacity-100">
           Open →
         </span>
       </span>

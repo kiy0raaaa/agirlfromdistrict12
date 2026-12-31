@@ -7,7 +7,7 @@ export default function OffDuty() {
     <>
       <section className="flex flex-col gap-5 px-6 pt-14 pb-10 lg:px-12 lg:pt-[72px] lg:pb-14">
         <span className="stamp text-ember">VICTOR’S DOWNTIME · PERSONAL LOG</span>
-        <h1 className="font-display text-[80px] leading-[80px] font-extrabold uppercase lg:text-[120px] lg:leading-[110px]">
+        <h1 className="font-display text-[clamp(56px,20vw,80px)] leading-none font-extrabold uppercase lg:text-[120px] lg:leading-[110px]">
           Off-duty
         </h1>
         <p className="max-w-[680px] text-ash">

@@ -10,14 +10,14 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="flex flex-col items-center gap-12 px-6 py-12 lg:flex-row lg:px-12 lg:py-[72px]">
-        <div className="flex flex-1 flex-col gap-7">
+      <section className="flex flex-col gap-10 px-6 pt-10 pb-12 xl:flex-row xl:items-center xl:gap-12 xl:px-12 xl:py-[72px]">
+        <div className="flex min-w-0 flex-1 flex-col gap-[18px] lg:gap-7">
           <span className="stamp text-ember">Tribute file · Ref KL-2026-Δ09</span>
-          <h1 className="font-display text-[120px] leading-[110px] font-black tracking-[-0.01em] lg:text-[160px] lg:leading-[176px]">
+          <h1 className="font-display text-[clamp(56px,21.5vw,120px)] leading-[0.92] font-black tracking-[-0.01em] lg:text-[160px] lg:leading-[176px]">
             WELCOME, SPONSOR.
           </h1>
           <h2 className="heading-m">Computer science student. Future Frontend Developer.</h2>
-          <p className="max-w-[600px] text-ash">
+          <p className="max-w-[600px] text-[13px] leading-5 text-ash lg:text-[15px] lg:leading-[25px]">
             Studying at Universitas Gadjah Mada. Outside class, I build web projects, tweak layouts until they feel right, and keep learning by doing.
           </p>
           <div className="flex flex-col gap-4 pt-2 sm:flex-row">
@@ -30,7 +30,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="flex w-full justify-center lg:w-auto lg:px-6">
+        <div className="flex w-full justify-center px-1 xl:w-auto xl:px-6">
           <ReapingSlip photo={profile} />
         </div>
       </section>
@@ -44,7 +44,7 @@ export default function Home() {
 
       {/* Index */}
       <section className="px-6 py-14 lg:px-12">
-        <div className="flex items-end gap-4 border-b border-bone-dim pb-5">
+        <div className="flex flex-col gap-2 border-b border-bone-dim pb-5 sm:flex-row sm:items-end sm:gap-4">
           <span className="stamp text-ember">Files</span>
           <h2 className="heading-l">Pick a file</h2>
         </div>

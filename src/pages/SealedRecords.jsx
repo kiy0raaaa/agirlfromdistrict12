@@ -24,7 +24,7 @@ export default function SealedRecords() {
         <span className="stamp text-ember">
           Restricted archive · {files.length} files · {sealedCount} sealed
         </span>
-        <h1 className="font-display text-[80px] leading-[80px] font-extrabold uppercase lg:text-[120px] lg:leading-[110px]">
+        <h1 className="font-display text-[clamp(56px,20vw,80px)] leading-none font-extrabold uppercase lg:text-[120px] lg:leading-[110px]">
           Sealed Records
         </h1>
         <p className="max-w-[680px] text-ash">

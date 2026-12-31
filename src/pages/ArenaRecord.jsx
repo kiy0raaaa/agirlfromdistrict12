@@ -14,15 +14,13 @@ export default function ArenaRecord() {
         <span className="stamp text-ember">
           Arena record · {experiences.length} alliances · {achievements.length} victories
         </span>
-        <span className="flex col-auto gap-20 items-center">
-          <h1 className="font-display text-[80px] leading-[80px] font-extrabold uppercase lg:text-[120px] lg:leading-[110px]">
-            Arena Record
-          </h1>
-          <p className="max-w-[680px] text-ash text-[13px] leading-5 lg:text-[15px] lg:leading-6">
-            Where I have served and what I have won. Experience and achievements are filed
-            separately. 
-          </p>
-        </span>
+        <h1 className="font-display text-[clamp(56px,20vw,80px)] leading-none font-extrabold uppercase lg:text-[120px] lg:leading-[110px]">
+          Arena Record
+        </h1>
+        <p className="max-w-[680px] text-ash text-[13px] leading-5 lg:text-[15px] lg:leading-6">
+          Where I have served and what I have won. Experience and achievements are filed
+          separately. 
+        </p>
         <nav className="stamp flex gap-6 pt-2">
           <a href="#alliances" className="border-b border-bone pb-1">Alliances ↓</a>
           <a href="#victories" className="border-b border-bone pb-1">Victories ↓</a>
@@ -31,7 +29,7 @@ export default function ArenaRecord() {
 
       {/* ALLIANCES = experience */}
       <section id="alliances" className="px-6 pb-16 lg:px-12">
-        <div className="flex items-end gap-4 border-b border-bone-dim pb-5">
+        <div className="flex flex-col gap-2 border-b border-bone-dim pb-5 sm:flex-row sm:items-end sm:gap-4">
           <span className="stamp text-ember">Experience</span>
           <h2 className="heading-l">Alliances</h2>
         </div>
@@ -59,7 +57,7 @@ export default function ArenaRecord() {
 
       {/* VICTORIES = achievements */}
       <section id="victories" className="px-6 pb-20 lg:px-12">
-        <div className="flex items-end gap-4 border-b border-bone-dim pb-5">
+        <div className="flex flex-col gap-2 border-b border-bone-dim pb-5 sm:flex-row sm:items-end sm:gap-4">
           <span className="stamp text-ember">Achievements</span>
           <h2 className="heading-l">Victories</h2>
         </div>
