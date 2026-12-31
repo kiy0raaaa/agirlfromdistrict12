@@ -1,0 +1,97 @@
+export const PASSPHRASE = 'KAERALABS'
+
+export const files = [
+  {
+    id: '01',
+    title: 'Observation notes',
+    meta: 'Cara observe dunia',
+    items: [
+      'Pays close attention to details, especially facial expressions, habits, and surroundings',
+      'Often notices small things that others tend to overlook',
+      'Observes both people and environments carefully before reacting',
+      'Interested in patterns, behavior, and visual structure',
+      'Believes aesthetics can reflect personality and intention',
+      'Usually processes observations internally before expressing thoughts',
+    ],
+  },
+  {
+    id: '02',
+    title: 'Internal state',
+    meta: 'Kondisi & growth',
+    items: [
+      'Currently focused on improving coding, analytical thinking, organization, and design skills',
+      'Continuously learning through self-study and experimentation',
+      'Trying to balance productivity, growth, and personal energy',
+      'Works toward becoming more confident in public speaking situations',
+      'Growth mindset remains active even during uncertain phases',
+      'Believes progress is built step by step through consistency',
+    ],
+  },
+  {
+    id: '03',
+    title: 'Personal patterns',
+    meta: 'Kebiasaan unik',
+    items: [
+      'Works best while listening to music during focused sessions',
+      'Enjoys creating a comfortable working atmosphere with coffee or snacks nearby',
+      'Learns more effectively through direct practice rather than passive reading',
+      'Often takes notes while watching tutorials or learning new concepts',
+      'Tends to refine and recheck work multiple times before finishing',
+      'Usually becomes deeply focused once fully engaged in a task',
+    ],
+  },
+  {
+    id: '04',
+    locked: true,
+    title: 'Classified',
+    unlockedTitle: 'Declassified',
+    meta: 'Secondary identity',
+    items: [
+      'Secondary identity currently under development behind primary systems',
+      'AI protocol initialized for future expansion and adaptive learning',
+      'Core directives remain classified until further progression is achieved',
+      'Behavioral framework continues evolving through experience and experimentation',
+      'Public-facing version does not fully represent internal architecture',
+      '[ACCESS DENIED — PROTOCOL STATUS: INCOMPLETE]',
+    ],
+  },
+  {
+    id: '05',
+    title: 'Internal archive',
+    meta: 'Thoughts / principles',
+    items: [
+      'Believes opportunities should be taken before they disappear',
+      'Values both effort and talent as important parts of growth',
+      'Prefers meaningful progress over rushing results',
+      'Enjoys understanding how and why things work',
+      'Views creativity and logic as equally important',
+      'Believes personal growth comes from continuous learning and experience',
+    ],
+  },
+  {
+    id: '06',
+    title: 'Behavior analysis',
+    meta: 'Cara bertindak',
+    items: [
+      'Usually responds to problems by identifying the root cause first',
+      'Prefers planning before execution but can adapt when situations change',
+      'Frequently contributes ideas and solutions during teamwork',
+      'Balances independent work with collaborative discussion',
+      'Tends to stay persistent until a problem is resolved',
+      'Comfortable handling both creative and analytical tasks',
+    ],
+  },
+  {
+    id: '07',
+    title: 'Active traits',
+    meta: 'Trait utama',
+    items: [
+      'Detail-oriented with strong attention to quality and precision',
+      'Fast learner who adapts quickly to new environments and concepts',
+      'Creative thinker with interest in design and visual storytelling',
+      'Communicative and comfortable interacting with different people',
+      'Friendly and cheerful personality with collaborative tendencies',
+      'Curious mindset driven by continuous improvement and exploration',
+    ],
+  },
+]

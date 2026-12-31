@@ -1,16 +1,17 @@
 import CapitolBlock from '../components/sections/CapitolBlock'
-import { bulletins } from '../data/offduty'
+import Interests from '../components/sections/Interests'
+import { bulletins, interests } from '../data/offduty'
 
 export default function OffDuty() {
   return (
     <>
       <section className="flex flex-col gap-5 px-6 pt-14 pb-10 lg:px-12 lg:pt-[72px] lg:pb-14">
-        <span className="stamp text-ember">Broadcast edition · Updated when the Capitol allows</span>
+        <span className="stamp text-ember">VICTOR’S DOWNTIME · PERSONAL LOG</span>
         <h1 className="font-display text-[80px] leading-[80px] font-extrabold uppercase lg:text-[120px] lg:leading-[110px]">
           Off-duty
         </h1>
         <p className="max-w-[680px] text-ash">
-          What is on my plate right now: focus, interests and what I am doing about them.
+          What is on my plate right now, and what I love when I am off the clock.
         </p>
       </section>
 
@@ -43,6 +44,8 @@ export default function OffDuty() {
             </div>
           </article>
         ))}
+
+        <Interests data={interests} />
       </section>
     </>
   )
